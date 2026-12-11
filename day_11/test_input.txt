@@ -1,0 +1,3 @@
+acc = acc + 100
+acc = -1000 - acc
+acc = acc + 100
