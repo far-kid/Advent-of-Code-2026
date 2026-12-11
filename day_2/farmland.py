@@ -25,4 +25,16 @@ for i in input_sequence:
 
 print(total_traveled)
 
+## part 2
+part_2_opt_key = "rvbgyo"
+sorted_prog = sorted(input_sequence , key= part_2_opt_key.index)
 
+total_traveled = 0
+current_color = 'r'
+for i in sorted_prog:
+    distance = lookup[current_color , i]
+    
+    total_traveled+=distance
+    current_color = i
+
+print(total_traveled)
